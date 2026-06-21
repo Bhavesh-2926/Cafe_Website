@@ -41,7 +41,11 @@ html {
 }
 
 body {
-    background-color: var(--bg-paper-dark);
+    background-image: url('assets/cafe_background_v2.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
     color: var(--color-text-dark);
     font-family: var(--font-body);
     line-height: 1.6;
@@ -79,18 +83,12 @@ body:hover #custom-cursor {
 /* ==========================================================================
    SCRAPBOOK THEMATIC STYLES
    ========================================================================== */
-/* Paper Texture Overlay */
 .scrapbook-bg-overlay {
     position: fixed;
     top: 0;
     left: 0;
     width: 100vw;
     height: 100vh;
-    background-color: var(--bg-paper);
-    background-image: 
-        radial-gradient(circle at 30% 20%, rgba(245, 239, 228, 0.8) 0%, transparent 60%),
-        radial-gradient(circle at 80% 70%, rgba(232, 223, 203, 0.6) 0%, transparent 50%),
-        repeating-linear-gradient(rgba(0,0,0,0.015) 0px, rgba(0,0,0,0.015) 1px, transparent 1px, transparent 24px);
     pointer-events: none;
     z-index: -2;
 }
