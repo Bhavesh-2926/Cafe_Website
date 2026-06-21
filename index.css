@@ -41,11 +41,7 @@ html {
 }
 
 body {
-    background-image: url('assets/cafe_background_v2.png');
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-attachment: fixed;
+    background-color: var(--bg-paper-dark);
     color: var(--color-text-dark);
     font-family: var(--font-body);
     line-height: 1.6;
@@ -89,8 +85,13 @@ body:hover #custom-cursor {
     left: 0;
     width: 100vw;
     height: 100vh;
+    background-image: url('assets/cafe_background_v2.webp');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
     pointer-events: none;
     z-index: -2;
+    transform: translate3d(0, 0, 0);
 }
 
 /* Notebook Binder Ring Edges */
@@ -1194,6 +1195,9 @@ body:hover #custom-cursor {
    RESPONSIVENESS (MOBILE FRIENDLY)
    ========================================================================== */
 @media (max-width: 1024px) {
+    .scrapbook-bg-overlay {
+        background-size: 100% 100% !important;
+    }
     .hero-grid {
         grid-template-columns: 1fr;
         gap: 40px;
