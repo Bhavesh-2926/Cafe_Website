@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hype Rooftop Cafe & Lounge | Kota's Premium Rooftop Dining</title>
+    <meta name="description" content="Experience premium rooftop dining at Hype Rooftop Cafe & Lounge in Gumanpura, Kota. Cozy scrapbook vibes, signature pizzas, spring rolls, paneer noodles, and starry skies.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Playpen+Sans:wght@300;400;600;800&family=Outfit:wght@300;400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="index.css">
+    <!-- GSAP for Animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollToPlugin.min.js"></script>
+</head>
+<body>
+    <!-- Custom Doodle Cursor -->
+    <div id="custom-cursor">
+        <svg viewBox="0 0 24 24" width="24" height="24">
+            <path d="M12,2 L14.5,8 L21,9 L16,13.5 L17.5,20 L12,16.5 L6.5,20 L8,13.5 L3,9 L9.5,8 Z" fill="none" stroke="#d97706" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+    </div>
+
+    <!-- Background Scrapbook Texture Layer -->
+    <div class="scrapbook-bg-overlay"></div>
+    <div class="scrapbook-page-border-left"></div>
+    <div class="scrapbook-page-border-right"></div>
+
+    <!-- Rope Navigation Bar -->
+    <header class="navbar-container">
+        <!-- SVG Rope Line -->
+        <svg class="nav-rope-svg" viewBox="0 0 1200 80" preserveAspectRatio="none">
+            <path d="M-10,15 C200,45 400,20 600,40 C800,60 1000,30 1210,25" fill="none" stroke="#c29a76" stroke-width="6" stroke-dasharray="1 1" />
+            <path d="M-10,15 C200,45 400,20 600,40 C800,60 1000,30 1210,25" fill="none" stroke="#8c6239" stroke-width="3" />
+        </svg>
+        <nav class="nav-links">
+            <div class="nav-item-wrapper" style="--hang-delay: 0.1s;">
+                <div class="rope-hanging-left"></div><div class="rope-hanging-right"></div>
+                <a href="#home" class="nav-plank active">
+                    <i class="fa-solid fa-house"></i>
+                    <span>HOME</span>
+                </a>
+            </div>
+            <div class="nav-item-wrapper" style="--hang-delay: 0.3s;">
+                <div class="rope-hanging-left"></div><div class="rope-hanging-right"></div>
+                <a href="#menu" class="nav-plank">
+                    <i class="fa-solid fa-utensils"></i>
+                    <span>MENU</span>
+                </a>
+            </div>
+            <div class="nav-item-wrapper" style="--hang-delay: 0.2s;">
+                <div class="rope-hanging-left"></div><div class="rope-hanging-right"></div>
+                <a href="#about" class="nav-plank">
+                    <i class="fa-solid fa-seedling"></i>
+                    <span>ABOUT</span>
+                </a>
+            </div>
+            <div class="nav-item-wrapper" style="--hang-delay: 0.4s;">
+                <div class="rope-hanging-left"></div><div class="rope-hanging-right"></div>
+                <a href="#gallery" class="nav-plank">
+                    <i class="fa-solid fa-camera"></i>
+                    <span>GALLERY</span>
+                </a>
+            </div>
+            <div class="nav-item-wrapper" style="--hang-delay: 0.15s;">
+                <div class="rope-hanging-left"></div><div class="rope-hanging-right"></div>
+                <a href="#contact" class="nav-plank">
+                    <i class="fa-solid fa-envelope"></i>
+                    <span>CONTACT</span>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="scrapbook-container">
+
+        <!-- 1. HOME / HERO SECTION -->
+        <section id="home" class="hero-section active-section">
+            <div class="hero-grid">
+                
+                <!-- Left Polaroid Frame -->
+                <div class="polaroid-wrapper left-polaroid tilt-element">
+                    <div class="washi-tape tape-pink"></div>
+                    <div class="polaroid-card">
+                        <div class="polaroid-image-container">
+                            <img src="assets/rooftop_vibe.jpg" alt="Hype Rooftop Vibe" class="polaroid-img">
+                            <div class="polaroid-watercolor-splash"></div>
+                        </div>
+                        <div class="polaroid-caption">
+                            <p>Good vibes & starry nights ♡</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Center Cafe Branding -->
+                <div class="hero-center-content">
+                    <div class="est-badge">
+                        <span class="est-ribbon">EST. 2019</span>
+                    </div>
+                    
+                    <h1 class="cafe-main-title">Hype Rooftop<br><span class="highlight-title">Cafe & Lounge</span></h1>
+                    <p class="cafe-tagline">Good food, sweet treats and happy moments on the rooftop.</p>
+                    
+                    <div class="hero-action-buttons">
+                        <a href="#menu" class="btn-handdrawn btn-green">
+                            <span>View Menu</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a href="#contact" class="btn-handdrawn btn-yellow btn-book-table">
+                            <span>Book Table</span>
+                            <i class="fa-solid fa-calendar-check"></i>
+                        </a>
+                    </div>
+
+                    <!-- Sketchy Cafe Illustration -->
+                    <div class="cafe-building-illustration">
+                        <!-- Custom Inline Cozy Rooftop SVG -->
+                        <svg viewBox="0 0 240 180" class="cozy-cafe-svg">
+                            <!-- Background clouds & stars -->
+                            <path d="M10,40 Q25,30 40,40 T70,40 T90,30" fill="none" stroke="#c3c3c3" stroke-width="1.5" stroke-linecap="round"/>
+                            <path d="M180,30 Q195,20 210,30 T240,30" fill="none" stroke="#c3c3c3" stroke-width="1.5" stroke-linecap="round"/>
+                            <path d="M120,15 L122,20 L127,20 L123,23 L125,28 L120,25 L115,28 L117,23 L113,20 L118,20 Z" fill="#fcd34d" stroke="#f59e0b" stroke-width="1"/>
+                            
+                            <!-- Cafe building outline -->
+                            <rect x="50" y="70" width="140" height="90" rx="4" fill="#fafaf9" stroke="#78350f" stroke-width="2.5" stroke-linejoin="round"/>
+                            
+                            <!-- Rooftop Railing (representing Rooftop Lounge) -->
+                            <rect x="45" y="45" width="150" height="25" fill="none" stroke="#78350f" stroke-width="2" stroke-linejoin="round"/>
+                            <line x1="55" y1="45" x2="55" y2="70" stroke="#78350f" stroke-width="2"/>
+                            <line x1="75" y1="45" x2="75" y2="70" stroke="#78350f" stroke-width="2"/>
+                            <line x1="95" y1="45" x2="95" y2="70" stroke="#78350f" stroke-width="2"/>
+                            <line x1="115" y1="45" x2="115" y2="70" stroke="#78350f" stroke-width="2"/>
+                            <line x1="135" y1="45" x2="135" y2="70" stroke="#78350f" stroke-width="2"/>
+                            <line x1="155" y1="45" x2="155" y2="70" stroke="#78350f" stroke-width="2"/>
+                            <line x1="175" y1="45" x2="175" y2="70" stroke="#78350f" stroke-width="2"/>
+                            <line x1="195" y1="45" x2="195" y2="70" stroke="#78350f" stroke-width="2"/>
+                            
+                            <!-- Rooftop Umbrellas & Tables -->
+                            <path d="M70,45 L85,25 L100,45 Z" fill="#fca5a5" stroke="#78350f" stroke-width="2"/>
+                            <line x1="85" y1="25" x2="85" y2="45" stroke="#78350f" stroke-width="2"/>
+                            <path d="M140,45 L155,25 L170,45 Z" fill="#93c5fd" stroke="#78350f" stroke-width="2"/>
+                            <line x1="155" y1="25" x2="155" y2="45" stroke="#78350f" stroke-width="2"/>
+
+                            <!-- Cafe Door -->
+                            <rect x="75" y="105" width="30" height="55" rx="3" fill="#fbcfe8" stroke="#78350f" stroke-width="2"/>
+                            <circle cx="82" cy="132" r="2" fill="#78350f"/>
+                            <path d="M75,115 L105,115" stroke="#78350f" stroke-width="1.5"/>
+                            <path d="M90,105 L90,160" stroke="#78350f" stroke-dasharray="2 2"/>
+
+                            <!-- Cafe Window -->
+                            <rect x="125" y="95" width="45" height="40" rx="3" fill="#fef08a" stroke="#78350f" stroke-width="2"/>
+                            <line x1="147.5" y1="95" x2="147.5" y2="135" stroke="#78350f" stroke-width="1.5"/>
+                            <line x1="125" y1="115" x2="170" y2="115" stroke="#78350f" stroke-width="1.5"/>
+                            <!-- Cozy plants -->
+                            <path d="M120,150 Q122,142 125,145 T130,140 Q133,148 120,150" fill="#86efac" stroke="#166534" stroke-width="1.5"/>
+                            <path d="M165,150 Q168,140 172,143 T178,138 Q181,148 165,150" fill="#86efac" stroke="#166534" stroke-width="1.5"/>
+                            
+                            <!-- Hanging Signboard -->
+                            <rect x="115" y="77" width="65" height="13" fill="#fde047" stroke="#78350f" stroke-width="1.5" rx="1"/>
+                            <text x="147.5" y="86" font-family="'Caveat', cursive" font-size="8" font-weight="bold" fill="#78350f" text-anchor="middle">HYPE ROOFTOP</text>
+                            
+                            <!-- Little Chalkboard Menu Sign -->
+                            <polygon points="15,160 25,130 35,160" fill="#4b5563" stroke="#78350f" stroke-width="2"/>
+                            <line x1="20" y1="145" x2="30" y2="145" stroke="#fff" stroke-width="1"/>
+                            <line x1="18" y1="152" x2="32" y2="152" stroke="#fff" stroke-width="1"/>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- Right Polaroid Frame -->
+                <div class="polaroid-wrapper right-polaroid tilt-element">
+                    <div class="washi-tape tape-green"></div>
+                    <div class="polaroid-card">
+                        <div class="polaroid-image-container">
+                            <img src="assets/pizza_vibe.jpg" alt="Hype Pizza Vibe" class="polaroid-img">
+                            <div class="polaroid-watercolor-splash"></div>
+                        </div>
+                        <div class="polaroid-caption">
+                            <p>Hype Special Pizza 🍕</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Bottom Four Scrapbook Highlight Cards -->
+            <div class="highlight-cards-grid">
+                
+                <!-- Card 1: Special Pizza -->
+                <div class="highlight-card tilt-element">
+                    <div class="highlight-icon-wrapper">
+                        <svg viewBox="0 0 100 100" class="card-doodle-icon" width="40" height="40">
+                            <path d="M50 10 L85 75 A45 45 0 0 1 15 75 Z" fill="#fef08a" stroke="#78350f" stroke-width="4" stroke-linejoin="round"/>
+                            <path d="M15 75 A45 45 0 0 0 85 75" fill="none" stroke="#78350f" stroke-width="8" stroke-linecap="round"/>
+                            <circle cx="42" cy="40" r="5" fill="#ef4444" stroke="#78350f" stroke-width="2"/>
+                            <circle cx="58" cy="55" r="5" fill="#ef4444" stroke="#78350f" stroke-width="2"/>
+                            <circle cx="35" cy="62" r="5" fill="#ef4444" stroke="#78350f" stroke-width="2"/>
+                            <path d="M45 25 Q50 30 55 25" fill="none" stroke="#22c55e" stroke-width="3" stroke-linecap="round"/>
+                            <path d="M30 48 Q35 53 40 48" fill="none" stroke="#22c55e" stroke-width="3" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="card-title">Hype Special Pizza</h3>
+                    <p class="card-desc">Baked to perfection with special cheese, roasted veggies & rooftop love.</p>
+                    <div class="card-footer">
+                        <span class="card-price">₹349</span>
+                        <span class="card-heart">♥</span>
+                    </div>
+                </div>
+
+                <!-- Card 2: Spring Roll -->
+                <div class="highlight-card tilt-element">
+                    <div class="highlight-icon-wrapper">
+                        <svg viewBox="0 0 100 100" class="card-doodle-icon" width="40" height="40">
+                            <rect x="20" y="35" width="55" height="22" rx="6" fill="#fde047" stroke="#78350f" stroke-width="4" transform="rotate(-15 47 46)"/>
+                            <path d="M22 41 C24 37 28 37 30 41" fill="none" stroke="#78350f" stroke-width="3" stroke-linecap="round"/>
+                            <path d="M38 37 C40 33 44 33 46 37" fill="none" stroke="#78350f" stroke-width="3" stroke-linecap="round"/>
+                            <rect x="25" y="48" width="55" height="22" rx="6" fill="#ca8a04" stroke="#78350f" stroke-width="4" transform="rotate(-10 52 59)"/>
+                            <path d="M27 54 C29 50 33 50 35 54" fill="none" stroke="#78350f" stroke-width="3" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="card-title">Crispy Spring Roll</h3>
+                    <p class="card-desc">Golden crispy sheets packed with seasoned veggies & sweet chili glaze.</p>
+                    <div class="card-footer">
+                        <span class="card-price">₹199</span>
+                        <span class="card-heart">♥</span>
+                    </div>
+                </div>
+
+                <!-- Card 3: Peri Peri Fries -->
+                <div class="highlight-card tilt-element">
+                    <div class="highlight-icon-wrapper">
+                        <svg viewBox="0 0 100 100" class="card-doodle-icon" width="40" height="40">
+                            <rect x="30" y="15" width="8" height="35" rx="2" fill="#fde047" stroke="#78350f" stroke-width="3"/>
+                            <rect x="42" y="10" width="8" height="40" rx="2" fill="#fde047" stroke="#78350f" stroke-width="3"/>
+                            <rect x="54" y="18" width="8" height="32" rx="2" fill="#fde047" stroke="#78350f" stroke-width="3"/>
+                            <rect x="64" y="22" width="7" height="28" rx="2" fill="#fde047" stroke="#78350f" stroke-width="3"/>
+                            <rect x="22" y="25" width="8" height="25" rx="2" fill="#fde047" stroke="#78350f" stroke-width="3" transform="rotate(-10 26 37)"/>
+                            <path d="M25 45 L75 45 L68 85 L32 85 Z" fill="#ef4444" stroke="#78350f" stroke-width="4" stroke-linejoin="round"/>
+                            <path d="M35 45 Q50 55 65 45" fill="none" stroke="#78350f" stroke-width="3"/>
+                            <path d="M50 58 Q55 52 60 58 Q60 63 50 70 Q40 63 40 58 Q45 52 50 58 Z" fill="#fff"/>
+                        </svg>
+                    </div>
+                    <h3 class="card-title">Peri Peri Fries</h3>
+                    <p class="card-desc">Spicy, tangy, freshly cut potatoes tossed in rich peri peri spice blend.</p>
+                    <div class="card-footer">
+                        <span class="card-price">₹179</span>
+                        <span class="card-heart">♥</span>
+                    </div>
+                </div>
+
+                <!-- Card 4: Paneer Noodles -->
+                <div class="highlight-card tilt-element">
+                    <div class="highlight-icon-wrapper">
+                        <svg viewBox="0 0 100 100" class="card-doodle-icon" width="40" height="40">
+                            <path d="M15 50 A35 35 0 0 0 85 50 Z" fill="#93c5fd" stroke="#78350f" stroke-width="4" stroke-linejoin="round"/>
+                            <rect x="35" y="85" width="30" height="6" fill="#78350f" rx="2"/>
+                            <path d="M22 50 Q30 35 40 50 Q50 35 60 50 Q70 35 78 50" fill="none" stroke="#fde047" stroke-width="4" stroke-linecap="round"/>
+                            <path d="M28 50 Q35 40 45 50 Q55 40 65 50 Q72 40 78 50" fill="none" stroke="#ca8a04" stroke-width="3" stroke-linecap="round"/>
+                            <rect x="32" y="42" width="12" height="12" rx="2" fill="#fff" stroke="#78350f" stroke-width="2"/>
+                            <rect x="54" y="44" width="12" height="12" rx="2" fill="#fff" stroke="#78350f" stroke-width="2"/>
+                            <line x1="75" y1="15" x2="45" y2="60" stroke="#78350f" stroke-width="4" stroke-linecap="round"/>
+                            <line x1="85" y1="18" x2="52" y2="62" stroke="#78350f" stroke-width="4" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="card-title">Paneer Noodles</h3>
+                    <p class="card-desc">Stir-fried noodles with soft paneer cubes, crisp greens & spices.</p>
+                    <div class="card-footer">
+                        <span class="card-price">₹229</span>
+                        <span class="card-heart">♥</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 2. MENU SECTION -->
+        <section id="menu" class="menu-section">
+            <div class="section-header-center">
+                <h2 class="section-title">Our Tasty Menu</h2>
+                <p class="section-subtitle">Freshly prepared highlights for your tastebuds</p>
+                <div class="handdrawn-divider">
+                    <svg viewBox="0 0 300 20" width="300" height="20">
+                        <path d="M10,10 Q80,18 150,10 T290,10" fill="none" stroke="#78350f" stroke-width="2.5" stroke-linecap="round"/>
+                        <path d="M15,14 Q82,22 148,14 T285,14" fill="none" stroke="#d97706" stroke-width="1" stroke-linecap="round"/>
+                    </svg>
+                </div>
+            </div>
+
+            <div class="menu-layout-grid">
+                
+                <!-- Category 1: Starters & Bites -->
+                <div class="menu-category-card">
+                    <h3 class="category-heading"><i class="fa-solid fa-fire"></i> Starters & Bites</h3>
+                    <ul class="menu-items-list">
+                        <li class="menu-item">
+                            <div class="item-meta">
+                                <span class="item-name">Spring Roll <span class="badge-veg">V</span></span>
+                                <span class="item-price">₹199</span>
+                            </div>
+                            <p class="item-desc">Crispy wraps stuffed with spring vegetables and glass noodles.</p>
+                        </li>
+                        <li class="menu-item">
+                            <div class="item-meta">
+                                <span class="item-name">Peri Peri Fries <span class="badge-veg">V</span></span>
+                                <span class="item-price">₹179</span>
+                            </div>
+                            <p class="item-desc">Crinkle-cut crispy fries tossed with signature peri peri dust.</p>
+                        </li>
+                        <li class="menu-item">
+                            <div class="item-meta">
+                                <span class="item-name">Cheese Garlic Bread</span>
+                                <span class="item-price">₹189</span>
+                            </div>
+                            <p class="item-desc">Toasted bread slices loaded with garlic butter and melted mozzarella.</p>
+                        </li>
+                        <li class="menu-item">
+                            <div class="item-meta">
+                                <span class="item-name">Loaded Nachos Supreme</span>
+                                <span class="item-price">₹219</span>
+                            </div>
+                            <p class="item-desc">Crispy corn chips with warm cheese sauce, salsa, and jalapenos.</p>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Category 2: Hype Mains & Pizzas -->
+                <div class="menu-category-card">
+                    <h3 class="category-heading"><i class="fa-solid fa-pizza-slice"></i> Hype Signature Mains</h3>
+                    <ul class="menu-items-list">
+                        <li class="menu-item highlighted-menu-item">
+                            <div class="item-meta">
+                                <span class="item-name">Hype Special Pizza <span class="badge-signature">HYPE</span></span>
+                                <span class="item-price">₹349</span>
+                            </div>
+                            <p class="item-desc">Rich tomato herb sauce, fresh basil, mushrooms, peppers, paneer, and load of mozzarella cheese.</p>
+                        </li>
+                        <li class="menu-item">
+                            <div class="item-meta">
+                                <span class="item-name">Paneer Noodles <span class="badge-veg">V</span></span>
+                                <span class="item-price">₹229</span>
+                            </div>
+                            <p class="item-desc">Wok-tossed noodles with soft marinated paneer cubes, colored bell peppers, and scallions.</p>
+                        </li>
+                        <li class="menu-item">
+                            <div class="item-meta">
+                                <span class="item-name">Alfredo Cream Pasta</span>
+                                <span class="item-price">₹259</span>
+                            </div>
+                            <p class="item-desc">Penne pasta tossed in rich parmesan cream sauce, served with garlic bread.</p>
+                        </li>
+                        <li class="menu-item">
+                            <div class="item-meta">
+                                <span class="item-name">Double Cheese Hype Burger</span>
+                                <span class="item-price">₹199</span>
+                            </div>
+                            <p class="item-desc">Juicy plant patty with double cheddar slice, caramelized onions, and house burger sauce.</p>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Category 3: Drinks & Shakes -->
+                <div class="menu-category-card">
+                    <h3 class="category-heading"><i class="fa-solid fa-glass-water"></i> Rooftop Refreshments</h3>
+                    <ul class="menu-items-list">
+                        <li class="menu-item">
+                            <div class="item-meta">
+                                <span class="item-name">Hype Specialty Latte</span>
+                                <span class="item-price">₹149</span>
+                            </div>
+                            <p class="item-desc">Espresso shot with steamed velvety milk, caramel drizzle, and cinnamon dusting.</p>
+                        </li>
+                        <li class="menu-item">
+                            <div class="item-meta">
+                                <span class="item-name">Blue Lagoon Mocktail</span>
+                                <span class="item-price">₹169</span>
+                            </div>
+                            <p class="item-desc">A refreshing blend of blue curacao syrup, fresh lemon, mint, and soda.</p>
+                        </li>
+                        <li class="menu-item">
+                            <div class="item-meta">
+                                <span class="item-name">Oreo Mud Shake</span>
+                                <span class="item-price">₹189</span>
+                            </div>
+                            <p class="item-desc">Rich double chocolate shake loaded with crushed Oreos and whipped cream.</p>
+                        </li>
+                        <li class="menu-item">
+                            <div class="item-meta">
+                                <span class="item-name">Fresh Mint Virgin Mojito</span>
+                                <span class="item-price">₹159</span>
+                            </div>
+                            <p class="item-desc">Lime muddled with fresh mint leaves and raw cane sugar, topped with sprite.</p>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- Digital QR Menu Showcase -->
+            <div class="qr-menu-banner">
+                <div class="qr-content-wrapper">
+                    <div class="qr-text">
+                        <h3><i class="fa-solid fa-qrcode"></i> Digital Menu on the Go</h3>
+                        <p>Scanning this QR code opens our interactive menu on your smartphone. Take our flavor catalog anywhere you roam!</p>
+                        <button class="btn-handdrawn btn-green open-qr-modal">
+                            <span>Scan QR Menu</span>
+                            <i class="fa-solid fa-expand"></i>
+                        </button>
+                    </div>
+                    <!-- Stylized SVG QR Code (Cozy Polaroid style) -->
+                    <div class="qr-polaroid tilt-element">
+                        <div class="qr-frame">
+                            <!-- Custom SVG QR code pattern -->
+                            <svg class="qr-code-svg" viewBox="0 0 100 100" width="120" height="120">
+                                <!-- Background -->
+                                <rect width="100" height="100" fill="#fff"/>
+                                <!-- Corner Position Detectors (Top Left, Top Right, Bottom Left) -->
+                                <rect x="5" y="5" width="25" height="25" fill="#78350f" rx="1"/>
+                                <rect x="10" y="10" width="15" height="15" fill="#fff" rx="1"/>
+                                <rect x="13" y="13" width="9" height="9" fill="#78350f" rx="1"/>
+
+                                <rect x="70" y="5" width="25" height="25" fill="#78350f" rx="1"/>
+                                <rect x="75" y="10" width="15" height="15" fill="#fff" rx="1"/>
+                                <rect x="78" y="188" width="9" height="9" fill="#78350f" rx="1"/> <!-- adjusted in coordinates below -->
+                                <rect x="78" y="13" width="9" height="9" fill="#78350f" rx="1"/>
+
+                                <rect x="5" y="70" width="25" height="25" fill="#78350f" rx="1"/>
+                                <rect x="10" y="75" width="15" height="15" fill="#fff" rx="1"/>
+                                <rect x="13" y="78" width="9" height="9" fill="#78350f" rx="1"/>
+
+                                <!-- Center Alignment Marker -->
+                                <rect x="75" y="75" width="10" height="10" fill="#78350f" rx="0.5"/>
+                                <rect x="77.5" y="77.5" width="5" height="5" fill="#fff" rx="0.5"/>
+                                <rect x="79" y="79" width="2" height="2" fill="#78350f"/>
+
+                                <!-- Random QR-like pattern blocks -->
+                                <rect x="35" y="5" width="10" height="5" fill="#78350f"/>
+                                <rect x="50" y="5" width="5" height="15" fill="#78350f"/>
+                                <rect x="60" y="10" width="5" height="5" fill="#78350f"/>
+                                <rect x="35" y="15" width="5" height="10" fill="#78350f"/>
+                                <rect x="45" y="20" width="15" height="5" fill="#78350f"/>
+                                
+                                <rect x="5" y="35" width="5" height="15" fill="#78350f"/>
+                                <rect x="15" y="45" width="10" height="5" fill="#78350f"/>
+                                <rect x="25" y="35" width="5" height="20" fill="#78350f"/>
+
+                                <rect x="35" y="35" width="15" height="15" fill="#78350f"/>
+                                <rect x="40" y="40" width="5" height="5" fill="#fff"/>
+                                <rect x="55" y="35" width="10" height="5" fill="#78350f"/>
+                                <rect x="70" y="35" width="5" height="10" fill="#78350f"/>
+                                <rect x="80" y="35" width="15" height="5" fill="#78350f"/>
+                                <rect x="85" y="45" width="10" height="10" fill="#78350f"/>
+
+                                <rect x="35" y="55" width="5" height="10" fill="#78350f"/>
+                                <rect x="45" y="55" width="20" height="5" fill="#78350f"/>
+                                <rect x="55" y="65" width="5" height="15" fill="#78350f"/>
+                                <rect x="65" y="60" width="15" height="10" fill="#78350f"/>
+                                
+                                <rect x="35" y="75" width="15" height="5" fill="#78350f"/>
+                                <rect x="35" y="85" width="5" height="10" fill="#78350f"/>
+                                <rect x="45" y="85" width="15" height="5" fill="#78350f"/>
+                                <rect x="65" y="80" width="5" height="15" fill="#78350f"/>
+                                <rect x="90" y="70" width="5" height="15" fill="#78350f"/>
+                                <rect x="85" y="90" width="10" height="5" fill="#78350f"/>
+                            </svg>
+                        </div>
+                        <div class="qr-caption">Scan Menu ♡</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. ABOUT SECTION -->
+        <section id="about" class="about-section">
+            <div class="about-grid">
+                
+                <!-- Left: Illustration & Info details -->
+                <div class="about-info-panel">
+                    <div class="washi-tape tape-yellow"></div>
+                    <h2 class="section-title text-left">About Hype Rooftop</h2>
+                    <p class="section-subtitle text-left">High vibes, delicious cuisine & panoramic skyline views</p>
+                    
+                    <div class="about-story-text">
+                        <p>Nestled on the 3rd floor of the Parwati Bhawan along Rawatbhata Road in Kota, Rajasthan, <strong>Hype Rooftop Cafe & Lounge</strong> is the city's premier destination for high-altitude dining and relaxation.</p>
+                        <p>We pride ourselves on offering a perfect balance between delicious fast-casual dishes (like our signature pizza, spicy peri-peri fries, and custom noodles) and a laid-back, cozy environment under the night stars.</p>
+                    </div>
+
+                    <div class="features-pill-row">
+                        <div class="feature-pill"><i class="fa-solid fa-chair"></i> Dine-in</div>
+                        <div class="feature-pill"><i class="fa-solid fa-car"></i> Drive-through</div>
+                        <div class="feature-pill"><i class="fa-solid fa-shield-halved"></i> No-contact delivery</div>
+                    </div>
+
+                    <!-- Statistics / Info Cards -->
+                    <div class="info-badges-row">
+                        <div class="info-badge">
+                            <span class="badge-num">4.3 ★</span>
+                            <span class="badge-lbl">120+ Reviews</span>
+                        </div>
+                        <div class="info-badge">
+                            <span class="badge-num">₹200-400</span>
+                            <span class="badge-lbl">Per Person</span>
+                        </div>
+                        <div class="info-badge">
+                            <span class="badge-num">11 PM</span>
+                            <span class="badge-lbl">Closing Time</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Collage / Large Polaroid -->
+                <div class="about-visual-panel">
+                    <div class="polaroid-wrapper about-polaroid tilt-element">
+                        <div class="washi-tape tape-pink"></div>
+                        <div class="polaroid-card">
+                            <div class="polaroid-image-container">
+                                <img src="assets/rooftop_sunset.jpg" alt="Hype Sunset View" class="polaroid-img">
+                                <div class="polaroid-watercolor-splash"></div>
+                            </div>
+                            <div class="polaroid-caption">
+                                <p>Kota's premium rooftop escape ☀</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 4. GALLERY SECTION -->
+        <section id="gallery" class="gallery-section">
+            <div class="section-header-center">
+                <h2 class="section-title">Vibe Gallery</h2>
+                <p class="section-subtitle">Snaps of delicious eats and lovely moments at Hype</p>
+                <div class="handdrawn-divider">
+                    <svg viewBox="0 0 300 20" width="300" height="20">
+                        <path d="M10,10 Q80,18 150,10 T290,10" fill="none" stroke="#78350f" stroke-width="2.5" stroke-linecap="round"/>
+                        <path d="M15,14 Q82,22 148,14 T285,14" fill="none" stroke="#d97706" stroke-width="1" stroke-linecap="round"/>
+                    </svg>
+                </div>
+            </div>
+
+            <!-- Polaroid Grid Layout -->
+            <div class="gallery-grid">
+                
+                <!-- Photo 1: Pizza Close-up -->
+                <div class="gallery-item tilt-element" style="--rotation: -3deg;">
+                    <div class="washi-tape tape-pink"></div>
+                    <div class="polaroid-card">
+                        <div class="polaroid-image-container">
+                            <img src="assets/gallery_pizza.jpg" alt="Fresh Pizza" class="polaroid-img">
+                        </div>
+                        <div class="polaroid-caption">
+                            <p>Hype Special Pizza 🍕</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Photo 2: Spring Roll -->
+                <div class="gallery-item tilt-element" style="--rotation: 2deg;">
+                    <div class="washi-tape tape-green"></div>
+                    <div class="polaroid-card">
+                        <div class="polaroid-image-container">
+                            <img src="assets/gallery_springroll.jpg" alt="Spring Rolls" class="polaroid-img">
+                        </div>
+                        <div class="polaroid-caption">
+                            <p>Crispy Spring Rolls 🥢</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Photo 3: Rooftop Lighting -->
+                <div class="gallery-item tilt-element" style="--rotation: -1deg;">
+                    <div class="washi-tape tape-yellow"></div>
+                    <div class="polaroid-card">
+                        <div class="polaroid-image-container">
+                            <img src="assets/gallery_decor.jpg" alt="Rooftop ambiance" class="polaroid-img">
+                        </div>
+                        <div class="polaroid-caption">
+                            <p>Warm rooftop ambiance ☄</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Photo 4: Paneer Noodles -->
+                <div class="gallery-item tilt-element" style="--rotation: 4deg;">
+                    <div class="washi-tape tape-pink"></div>
+                    <div class="polaroid-card">
+                        <div class="polaroid-image-container">
+                            <img src="assets/gallery_noodles.jpg" alt="Noodles" class="polaroid-img">
+                        </div>
+                        <div class="polaroid-caption">
+                            <p>Paneer Noodles 🍜</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Photo 5: Cocktails -->
+                <div class="gallery-item tilt-element" style="--rotation: -2deg;">
+                    <div class="washi-tape tape-green"></div>
+                    <div class="polaroid-card">
+                        <div class="polaroid-image-container">
+                            <img src="assets/gallery_drinks.jpg" alt="Sparkling Drinks" class="polaroid-img">
+                        </div>
+                        <div class="polaroid-caption">
+                            <p>Refreshing Mocktails 🍹</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Photo 6: Fries -->
+                <div class="gallery-item tilt-element" style="--rotation: 3deg;">
+                    <div class="washi-tape tape-yellow"></div>
+                    <div class="polaroid-card">
+                        <div class="polaroid-image-container">
+                            <img src="assets/gallery_fries.jpg" alt="Fries" class="polaroid-img">
+                        </div>
+                        <div class="polaroid-caption">
+                            <p>Spicy Peri Peri Fries 🍟</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 5. CONTACT & BOOKING SECTION -->
+        <section id="contact" class="contact-section">
+            <div class="contact-grid">
+                
+                <!-- Left panel: Contact Details & Table Booking CTA -->
+                <div class="contact-info-panel">
+                    <div class="washi-tape tape-pink"></div>
+                    <h2 class="section-title text-left">Get In Touch</h2>
+                    <p class="section-subtitle text-left">We would love to host your next party or hangout!</p>
+                    
+                    <div class="booking-cta-box">
+                        <h3><i class="fa-solid fa-champagne-glasses"></i> Book a Table</h3>
+                        <p>To reserve the best spot on the rooftop, give us a call directly! We accept bookings for dates, family dinners, and birthday parties.</p>
+                        <a href="tel:09610200156" class="btn-handdrawn btn-green btn-call-now">
+                            <i class="fa-solid fa-phone-volume"></i>
+                            <span>Call: 096102 00156</span>
+                        </a>
+                    </div>
+
+                    <div class="contact-details-list">
+                        <div class="contact-detail-item">
+                            <div class="detail-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div class="detail-text">
+                                <h4>Address</h4>
+                                <p>Roof Top, 3rd Floor, Parwati Bhawan, Rawatbhata Rd, Gumanpura, Kota, Rajasthan 324007</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-detail-item">
+                            <div class="detail-icon"><i class="fa-solid fa-clock"></i></div>
+                            <div class="detail-text">
+                                <h4>Opening Hours</h4>
+                                <p>Open Daily: 11:00 AM – 11:00 PM</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-detail-item">
+                            <div class="detail-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div class="detail-text">
+                                <h4>Contact Number</h4>
+                                <p>+91 96102 00156</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right panel: Stylized Scrapbook Map / Form -->
+                <div class="contact-map-panel">
+                    <div class="washi-tape tape-yellow"></div>
+                    <div class="map-polaroid-frame">
+                        <div class="map-container-mock">
+                            <!-- Premium Interactive Map Widget (OpenStreetMap / Leaflet or clean static map placeholder) -->
+                            <!-- Let's embed a clean Google Maps iframe that matches Rawatbhata Rd, Kota -->
+                            <iframe 
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3611.0264101438906!2d75.8378775!3d25.168581899999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x396f9bfdfcae6a47%3A0xe5a3c9be015fbe83!2sHype%20Rooftop%20Cafe%20Lounge!5e0!3m2!1sen!2sin!4v1718872000000!5m2!1sen!2sin" 
+                                width="100%" 
+                                height="100%" 
+                                style="border:0; filter: sepia(10%) contrast(90%) hue-rotate(15deg);" 
+                                allowfullscreen="" 
+                                loading="lazy" 
+                                referrerpolicy="no-referrer-when-downgrade">
+                            </iframe>
+                        </div>
+                        <div class="map-caption">
+                            <span>📍 Parwati Bhawan, Rawatbhata Rd, Kota</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-bottom">
+            <p>© 2026 Hype Rooftop Cafe & Lounge. Handcrafted with love & cozy watercolor code.</p>
+        </div>
+    </footer>
+
+    <!-- Glassmorphic Modal for QR Code Menu -->
+    <div class="glass-modal-overlay" id="qr-modal">
+        <div class="glass-modal-content">
+            <button class="close-modal-btn">&times;</button>
+            <div class="modal-body-qr">
+                <h2>Scan Our Digital Menu</h2>
+                <p>Point your phone camera at the QR code below to view the digital menu instantly.</p>
+                <div class="large-qr-container">
+                    <!-- Scaled SVG QR Code -->
+                    <svg class="qr-code-svg-large" viewBox="0 0 100 100" width="240" height="240">
+                        <rect width="100" height="100" fill="#fff"/>
+                        <rect x="5" y="5" width="25" height="25" fill="#1e293b" rx="1"/>
+                        <rect x="10" y="10" width="15" height="15" fill="#fff" rx="1"/>
+                        <rect x="13" y="13" width="9" height="9" fill="#1e293b" rx="1"/>
+
+                        <rect x="70" y="5" width="25" height="25" fill="#1e293b" rx="1"/>
+                        <rect x="75" y="10" width="15" height="15" fill="#fff" rx="1"/>
+                        <rect x="78" y="13" width="9" height="9" fill="#1e293b" rx="1"/>
+
+                        <rect x="5" y="70" width="25" height="25" fill="#1e293b" rx="1"/>
+                        <rect x="10" y="75" width="15" height="15" fill="#fff" rx="1"/>
+                        <rect x="13" y="78" width="9" height="9" fill="#1e293b" rx="1"/>
+
+                        <rect x="75" y="75" width="10" height="10" fill="#1e293b" rx="0.5"/>
+                        <rect x="77.5" y="77.5" width="5" height="5" fill="#fff" rx="0.5"/>
+                        <rect x="79" y="79" width="2" height="2" fill="#1e293b"/>
+
+                        <rect x="35" y="5" width="10" height="5" fill="#1e293b"/>
+                        <rect x="50" y="5" width="5" height="15" fill="#1e293b"/>
+                        <rect x="60" y="10" width="5" height="5" fill="#1e293b"/>
+                        <rect x="35" y="15" width="5" height="10" fill="#1e293b"/>
+                        <rect x="45" y="20" width="15" height="5" fill="#1e293b"/>
+                        
+                        <rect x="5" y="35" width="5" height="15" fill="#1e293b"/>
+                        <rect x="15" y="45" width="10" height="5" fill="#1e293b"/>
+                        <rect x="25" y="35" width="5" height="20" fill="#1e293b"/>
+
+                        <rect x="35" y="35" width="15" height="15" fill="#1e293b"/>
+                        <rect x="40" y="40" width="5" height="5" fill="#fff"/>
+                        <rect x="55" y="35" width="10" height="5" fill="#1e293b"/>
+                        <rect x="70" y="35" width="5" height="10" fill="#1e293b"/>
+                        <rect x="80" y="35" width="15" height="5" fill="#1e293b"/>
+                        <rect x="85" y="45" width="10" height="10" fill="#1e293b"/>
+
+                        <rect x="35" y="55" width="5" height="10" fill="#1e293b"/>
+                        <rect x="45" y="55" width="20" height="5" fill="#1e293b"/>
+                        <rect x="55" y="65" width="5" height="15" fill="#1e293b"/>
+                        <rect x="65" y="60" width="15" height="10" fill="#1e293b"/>
+                        
+                        <rect x="35" y="75" width="15" height="5" fill="#1e293b"/>
+                        <rect x="35" y="85" width="5" height="10" fill="#1e293b"/>
+                        <rect x="45" y="85" width="15" height="5" fill="#1e293b"/>
+                        <rect x="65" y="80" width="5" height="15" fill="#1e293b"/>
+                        <rect x="90" y="70" width="5" height="15" fill="#1e293b"/>
+                        <rect x="85" y="90" width="10" height="5" fill="#1e293b"/>
+                    </svg>
+                </div>
+                <div class="modal-actions">
+                    <a href="tel:09610200156" class="btn-handdrawn btn-yellow">
+                        <i class="fa-solid fa-phone"></i> Call for Booking
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Script file -->
+    <script src="animation.js"></script>
+</body>
+</html>
